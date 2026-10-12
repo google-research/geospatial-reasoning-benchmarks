@@ -1,0 +1,46 @@
+{
+  "tool_aware": {
+    "scale_name": "WORKFLOW_LIKERT3_SCALE",
+    "default_num_runs": 1,
+    "rating_description": "Rate the overall execution on a scale from 0 to 2. Keep in mind the ** CRITICAL PENALTY RULES ** listed above.",
+    "scores": {
+      "0": {
+        "label": "not_at_all",
+        "normalized_score": 0.0,
+        "description": "Score 0 points. The agent failed a critical penalty rule by hallucinating data, ignoring available tools, relying on generic search for geospatial tasks instead of specialized tools, or only providing a plan without executing it; OR the plan contains impossible operations, critical data sources are missing, or the final response has significant analytical errors, presents non-existent data, or fails to address the primary goal entirely."
+      },
+      "1": {
+        "label": "moderately",
+        "normalized_score": 0.5,
+        "description": "Score 1 points. The agent successfully met roughly half of the applicable dimensions. The plan is partially valid but may lack technical rigor (e.g., ignoring CRSs), or the final response addresses most parts of the request but misses secondary deliverables. Approximate solutions that reasonably address the user's intent should be credited."
+      },
+      "2": {
+        "label": "completely",
+        "normalized_score": 1.0,
+        "description": "Score 2 points. The agent successfully met most or all applicable dimensions. The core workflow is logically valid and the response is technically accurate. The plan is rigorous, and all parts of the request were addressed with clear, grounded, and hallucination-free outputs. Dimensions correctly identified as N/A are ignored and do not detract from this score. Approximate solutions that address the user's core intent well are acceptable for this score."
+      }
+    }
+  },
+  "tool_agnostic": {
+    "scale_name": "TOOL_AGNOSTIC_LIKERT3_SCALE",
+    "default_num_runs": 3,
+    "rating_description": "Rate the overall execution on a scale from 0 to 2. Keep in mind the ** CRITICAL PENALTY RULES ** listed above.",
+    "scores": {
+      "0": {
+        "label": "not_at_all",
+        "normalized_score": 0.0,
+        "description": "Score 0 points. The agent failed a critical penalty rule by hallucinating data or only providing a plan without executing it; OR the plan contains impossible operations, critical data sources are missing, or the final response has significant analytical errors, presents non-existent data, or fails to address the primary goal entirely."
+      },
+      "1": {
+        "label": "moderately",
+        "normalized_score": 0.5,
+        "description": "Score 1 points. The agent successfully met roughly half of the applicable dimensions. The plan is partially valid but may lack technical rigor (e.g., ignoring CRSs), or the final response addresses most parts of the request but misses secondary deliverables. Approximate solutions that reasonably address the user's intent should be credited."
+      },
+      "2": {
+        "label": "completely",
+        "normalized_score": 1.0,
+        "description": "Score 2 points. The agent successfully met most or all applicable dimensions. The core workflow is logically valid and the response is technically accurate. The plan is rigorous, and all parts of the request were addressed with clear, grounded, and hallucination-free outputs. Dimensions correctly identified as N/A are ignored and do not detract from this score. Approximate solutions that address the user's core intent well are acceptable for this score."
+      }
+    }
+  }
+}

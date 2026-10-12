@@ -1,0 +1,1391 @@
+{
+  "benchmark": "GeoKTools",
+  "version": "1.0.0",
+  "split": "dev",
+  "total_queries": 85,
+  "total_unique_question_templates": 19,
+  "template_count_note": "All 19 unique question_template strings are included. k2_places_dc_superlative_state_variant (1 case, geoktools_dev_074) keeps an earlier wording of the k2_places_dc_superlative_substate template string that lacks \"in {parent_region}\"; its query does name the parent region, and its solver is the same.",
+  "k_distribution": {
+    "K=1": 10,
+    "K=2": 50,
+    "K=3": 15,
+    "K=4": 10
+  },
+  "scoring": {
+    "method": "structured_answer",
+    "numeric_tolerance_ratio": 0.1,
+    "numeric_fallback": "max(1.0 - MAPE, 0.0)",
+    "string_metric": "rouge_l_fmeasure"
+  },
+  "cases": [
+    {
+      "query_id": "geoktools_dev_000",
+      "original_eval_id": "000",
+      "k_level": 1,
+      "template_id": "k1_location_extreme_coordinate",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. What is the easternmost longitude of Rhode Island? Round to two decimal places. Longitude: __",
+      "golden_answer": [
+        -71.09
+      ],
+      "golden_answer_raw": "[-71.09]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "What is the {direction_extreme} {coordinate_type} of {specific_region_string}{parent_region_string}? Round to two decimal places. {coordinate_type_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_001",
+      "original_eval_id": "001",
+      "k_level": 1,
+      "template_id": "k1_location_extreme_coordinate",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. What is the westernmost longitude of Hancock County, Mississippi? Round to two decimal places. Longitude: __",
+      "golden_answer": [
+        -89.69
+      ],
+      "golden_answer_raw": "[-89.69]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "What is the {direction_extreme} {coordinate_type} of {specific_region_string}{parent_region_string}? Round to two decimal places. {coordinate_type_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_002",
+      "original_eval_id": "002",
+      "k_level": 1,
+      "template_id": "k1_location_extreme_coordinate",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. What is the southernmost latitude of Rhode Island? Round to two decimal places. Latitude: __",
+      "golden_answer": [
+        41.1
+      ],
+      "golden_answer_raw": "[41.1]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "What is the {direction_extreme} {coordinate_type} of {specific_region_string}{parent_region_string}? Round to two decimal places. {coordinate_type_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_003",
+      "original_eval_id": "003",
+      "k_level": 1,
+      "template_id": "k1_location_extreme_coordinate",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. What is the easternmost longitude of Washington, District of Columbia? Round to two decimal places. Longitude: __",
+      "golden_answer": [
+        -76.91
+      ],
+      "golden_answer_raw": "[-76.91]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "What is the {direction_extreme} {coordinate_type} of {specific_region_string}{parent_region_string}? Round to two decimal places. {coordinate_type_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_004",
+      "original_eval_id": "004",
+      "k_level": 1,
+      "template_id": "k1_location_extreme_coordinate",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. What is the westernmost longitude of Honolulu County, Hawaii? Round to two decimal places. Longitude: __",
+      "golden_answer": [
+        -178.44
+      ],
+      "golden_answer_raw": "[-178.44]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "What is the {direction_extreme} {coordinate_type} of {specific_region_string}{parent_region_string}? Round to two decimal places. {coordinate_type_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_005",
+      "original_eval_id": "005",
+      "k_level": 1,
+      "template_id": "k1_datacommons_variable_ratio",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Which county in Kentucky had the seventh-highest ratio of number of households without internet to number of households without a computer as of 2019? Consider only counties where the number of households without a computer is not 0. County: __, Ratio (0.0000): __",
+      "golden_answer": [
+        "Henry County",
+        1.6154
+      ],
+      "golden_answer_raw": "[\"Henry County\", 1.6154]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Which {region_type} in {parent_region} had the {ordinal_string}{superlative} ratio of {dc_stat_string_1} to {dc_stat_string_2} as of {year}? Consider only {region_type_plural} where the {dc_stat_string_2} is not 0. {region_type_cap}: __, Ratio (0.0000): __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_006",
+      "original_eval_id": "006",
+      "k_level": 3,
+      "template_id": "k3_places_dc_location_farthest_from_landmark",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Identify the county in Nebraska that is farthest away from Carhenge, and then determine the number of people over 65 years old in 2022 for that county. Use the center point of Carhenge to represent it. Farthest away county: __, Number of people over 65 years old: __",
+      "golden_answer": [
+        "Richardson County",
+        1898
+      ],
+      "golden_answer_raw": "[\"Richardson County\", 1898]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Identify the {region_type} in {parent_region} that is farthest away from {landmark_name}, and then determine the {dc_stat_string} in {year} for that {region_type}. Use the center point of {landmark_name} to represent it. Farthest away {region_type}: __, {dc_stat_string_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_007",
+      "original_eval_id": "007",
+      "k_level": 1,
+      "template_id": "k1_datacommons_variable_ratio",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Which state in the United States had the eighth-lowest ratio of number of households without internet to number of households without a computer as of 2022? Consider only states where the number of households without a computer is not 0. State: __, Ratio (0.0000): __",
+      "golden_answer": [
+        "New Hampshire",
+        1.308
+      ],
+      "golden_answer_raw": "[\"New Hampshire\", 1.308]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Which {region_type} in {parent_region} had the {ordinal_string}{superlative} ratio of {dc_stat_string_1} to {dc_stat_string_2} as of {year}? Consider only {region_type_plural} where the {dc_stat_string_2} is not 0. {region_type_cap}: __, Ratio (0.0000): __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_008",
+      "original_eval_id": "008",
+      "k_level": 3,
+      "template_id": "k3_places_dc_location_farthest_from_landmark",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Identify the county in Arkansas that is farthest away from Thorncrown Chapel, and then determine the number of households without internet in 2021 for that county. Use the center point of Thorncrown Chapel to represent it. Farthest away county: __, Number of households without internet: __",
+      "golden_answer": [
+        "Chicot County",
+        1130
+      ],
+      "golden_answer_raw": "[\"Chicot County\", 1130]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Identify the {region_type} in {parent_region} that is farthest away from {landmark_name}, and then determine the {dc_stat_string} in {year} for that {region_type}. Use the center point of {landmark_name} to represent it. Farthest away {region_type}: __, {dc_stat_string_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_009",
+      "original_eval_id": "009",
+      "k_level": 1,
+      "template_id": "k1_datacommons_variable_ratio",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Which county in New Mexico had the fifth-highest ratio of number of households without internet to number of households without a computer as of 2021? Consider only counties where the number of households without a computer is not 0. County: __, Ratio (0.0000): __",
+      "golden_answer": [
+        "Do\u00c3\u00b1a Ana County",
+        1.7307
+      ],
+      "golden_answer_raw": "[\"Do\u00c3\u00b1a Ana County\", 1.7307]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Which {region_type} in {parent_region} had the {ordinal_string}{superlative} ratio of {dc_stat_string_1} to {dc_stat_string_2} as of {year}? Consider only {region_type_plural} where the {dc_stat_string_2} is not 0. {region_type_cap}: __, Ratio (0.0000): __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_010",
+      "original_eval_id": "010",
+      "k_level": 3,
+      "template_id": "k3_places_dc_location_farthest_from_landmark",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Identify the postal code in Hawaii that is farthest away from Pearl Harbor National Memorial, and then determine the median age in 2021 for that postal code. Use the center point of Pearl Harbor National Memorial to represent it. Farthest away postal code: __, Median age: __",
+      "golden_answer": [
+        "96749",
+        45.7
+      ],
+      "golden_answer_raw": "[\"96749\", 45.7]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Identify the {region_type} in {parent_region} that is farthest away from {landmark_name}, and then determine the {dc_stat_string} in {year} for that {region_type}. Use the center point of {landmark_name} to represent it. Farthest away {region_type}: __, {dc_stat_string_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_011",
+      "original_eval_id": "011",
+      "k_level": 1,
+      "template_id": "k1_datacommons_variable_ratio",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Which county in Colorado had the fourth-lowest ratio of number of households without internet to number of households as of 2020? Consider only counties where the number of households is not 0. County: __, Ratio (0.0000): __",
+      "golden_answer": [
+        "Boulder County",
+        0.0514
+      ],
+      "golden_answer_raw": "[\"Boulder County\", 0.0514]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Which {region_type} in {parent_region} had the {ordinal_string}{superlative} ratio of {dc_stat_string_1} to {dc_stat_string_2} as of {year}? Consider only {region_type_plural} where the {dc_stat_string_2} is not 0. {region_type_cap}: __, Ratio (0.0000): __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_012",
+      "original_eval_id": "012",
+      "k_level": 3,
+      "template_id": "k3_places_dc_location_farthest_from_landmark",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Identify the county in South Dakota that is farthest away from Mount Rushmore, and then determine the number of people enrolled in schools in 2020 for that county. Use the center point of Mount Rushmore to represent it. Farthest away county: __, Number of people enrolled in schools: __",
+      "golden_answer": [
+        "Union County",
+        3596
+      ],
+      "golden_answer_raw": "[\"Union County\", 3596]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Identify the {region_type} in {parent_region} that is farthest away from {landmark_name}, and then determine the {dc_stat_string} in {year} for that {region_type}. Use the center point of {landmark_name} to represent it. Farthest away {region_type}: __, {dc_stat_string_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_013",
+      "original_eval_id": "013",
+      "k_level": 1,
+      "template_id": "k1_datacommons_variable_ratio",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Which state in the United States had the second-highest ratio of number of undergraduate students to number of high school students as of 2018? Consider only states where the number of high school students is not 0. State: __, Ratio (0.0000): __",
+      "golden_answer": [
+        "Rhode Island",
+        1.579
+      ],
+      "golden_answer_raw": "[\"Rhode Island\", 1.579]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Which {region_type} in {parent_region} had the {ordinal_string}{superlative} ratio of {dc_stat_string_1} to {dc_stat_string_2} as of {year}? Consider only {region_type_plural} where the {dc_stat_string_2} is not 0. {region_type_cap}: __, Ratio (0.0000): __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_014",
+      "original_eval_id": "014",
+      "k_level": 3,
+      "template_id": "k3_places_dc_location_farthest_from_landmark",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Identify the county in Nebraska that is farthest away from Carhenge, and then determine the median age in 2019 for that county. Use the center point of Carhenge to represent it. Farthest away county: __, Median age: __",
+      "golden_answer": [
+        "Richardson County",
+        47.7
+      ],
+      "golden_answer_raw": "[\"Richardson County\", 47.7]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Identify the {region_type} in {parent_region} that is farthest away from {landmark_name}, and then determine the {dc_stat_string} in {year} for that {region_type}. Use the center point of {landmark_name} to represent it. Farthest away {region_type}: __, {dc_stat_string_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_015",
+      "original_eval_id": "015",
+      "k_level": 2,
+      "template_id": "k2_climate_risk_ee_admin_water_stress",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. For Omaha, Nebraska (based on its administrative boundary), what is the projected water stress score in 2030 under the SSP585 scenario? Score: __",
+      "golden_answer": [
+        0.120176445
+      ],
+      "golden_answer_raw": "[0.120176445]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "For {region_name}, {state_name} (based on its administrative boundary), what is the projected water stress {metric_type} in {year} under the {scenario} scenario? {metric_type_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_016",
+      "original_eval_id": "016",
+      "k_level": 2,
+      "template_id": "k2_climate_risk_ee_admin_water_stress",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. For Los Angeles, California (based on its administrative boundary), what is the projected water stress score in 2030 under the SSP370 scenario? Score: __",
+      "golden_answer": [
+        5
+      ],
+      "golden_answer_raw": "[5]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "For {region_name}, {state_name} (based on its administrative boundary), what is the projected water stress {metric_type} in {year} under the {scenario} scenario? {metric_type_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_017",
+      "original_eval_id": "017",
+      "k_level": 2,
+      "template_id": "k2_climate_risk_buffer_water_stress",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. For the center of Miami, Florida with a 1449m radius, What is the projected water stress category in 2050 under the SSP370 scenario? Category: __",
+      "golden_answer": [
+        "Low-medium (10-20%)"
+      ],
+      "golden_answer_raw": "[\"Low-medium (10-20%)\"]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "For the center of {region_name}, {state_name} with a {radius_meters}m radius, What is the projected water stress {metric_type} in {year} under the {scenario} scenario? {metric_type_cap}: __",
+      "snapshot_date": "2026-09-29"
+    },
+    {
+      "query_id": "geoktools_dev_018",
+      "original_eval_id": "018",
+      "k_level": 2,
+      "template_id": "k2_climate_risk_buffer_water_stress",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. For the center of Pike County, Kentucky with a 1980m radius, What is the projected water stress category in 2050 under the SSP370 scenario? Category: __",
+      "golden_answer": [
+        "Medium-high (20-40%)"
+      ],
+      "golden_answer_raw": "[\"Medium-high (20-40%)\"]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "For the center of {region_name}, {state_name} with a {radius_meters}m radius, What is the projected water stress {metric_type} in {year} under the {scenario} scenario? {metric_type_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_019",
+      "original_eval_id": "019",
+      "k_level": 2,
+      "template_id": "k2_climate_risk_ee_admin_water_stress",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. For Los Angeles, California (based on its administrative boundary), what is the projected water stress category in 2050 under the SSP585 scenario? Category: __",
+      "golden_answer": [
+        "Arid and low water use"
+      ],
+      "golden_answer_raw": "[\"Arid and low water use\"]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "For {region_name}, {state_name} (based on its administrative boundary), what is the projected water stress {metric_type} in {year} under the {scenario} scenario? {metric_type_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_020",
+      "original_eval_id": "020",
+      "k_level": 2,
+      "template_id": "k2_climate_risk_buffer_water_stress",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. For the center of Raleigh, North Carolina with a 755m radius, What is the projected water stress score in 2050 under the SSP370 scenario? Score: __",
+      "golden_answer": [
+        4.15
+      ],
+      "golden_answer_raw": "[4.15]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "For the center of {region_name}, {state_name} with a {radius_meters}m radius, What is the projected water stress {metric_type} in {year} under the {scenario} scenario? {metric_type_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_021",
+      "original_eval_id": "021",
+      "k_level": 2,
+      "template_id": "k2_climate_risk_ee_admin_water_stress",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. For Washington, District of Columbia (based on its administrative boundary), what is the projected water stress category in 2050 under the SSP585 scenario? Category: __",
+      "golden_answer": [
+        "Low-medium (10-20%)"
+      ],
+      "golden_answer_raw": "[\"Low-medium (10-20%)\"]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "For {region_name}, {state_name} (based on its administrative boundary), what is the projected water stress {metric_type} in {year} under the {scenario} scenario? {metric_type_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_022",
+      "original_eval_id": "022",
+      "k_level": 2,
+      "template_id": "k2_climate_risk_buffer_water_stress",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. For the center of Omaha, Nebraska with a 1718m radius, What is the projected water stress category in 2030 under the SSP585 scenario? Category: __",
+      "golden_answer": [
+        "Low (<10%)"
+      ],
+      "golden_answer_raw": "[\"Low (<10%)\"]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "For the center of {region_name}, {state_name} with a {radius_meters}m radius, What is the projected water stress {metric_type} in {year} under the {scenario} scenario? {metric_type_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_023",
+      "original_eval_id": "023",
+      "k_level": 2,
+      "template_id": "k2_climate_risk_ee_admin_water_stress",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. For New York, New York (based on its administrative boundary), what is the projected water stress score in 2050 under the SSP370 scenario? Score: __",
+      "golden_answer": [
+        4.429972029898887
+      ],
+      "golden_answer_raw": "[4.429972029898887]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "For {region_name}, {state_name} (based on its administrative boundary), what is the projected water stress {metric_type} in {year} under the {scenario} scenario? {metric_type_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_024",
+      "original_eval_id": "024",
+      "k_level": 4,
+      "template_id": "k4_weather_location_places_dc_centroid_distance",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. How many postal codes in Benton County, Washington have all their gas stations located more than 1500 meters from the postal code's geographic center? Among those postal codes, which one experienced the highest average daily temperature in Kelvin on February 3, 2023? At any given time, the temperature value experienced by a region is the average of all the recorded values within that region. Report the count of qualifying postal codes, the winning postal code, its average daily temperature (rounded to 2 decimal places), the number of gas stations in it, and its number of households without internet as of 2022. Count of postal codes: __, Postal code: __, Average daily temperature (rounded to 2 decimal places): __, Gas stations: __, Number of households without internet: __",
+      "golden_answer": [
+        5,
+        "99337",
+        273.17,
+        9,
+        511
+      ],
+      "golden_answer_raw": "[5, \"99337\", 273.17, 9, 511]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "How many {region_type_plural} in {parent_region_str} have all their {entity} located more than {distance} meters from the {region_type}'s geographic center? Among those {region_type_plural}, which one experienced the highest {aggregation} daily {weather_type} in {weather_unit} on {date_string}? At any given time, the {weather_type} value experienced by a region is the average of all the recorded values within that region. Report the count of qualifying {region_type_plural}, the winning {region_type}, its {aggregation} daily {weather_type} (rounded to 2 decimal places), the number of {entity} in it, and its {dc_stat_string} as of {year}. Count of {region_type_plural}: __, {region_type_cap}: __, {aggregation_cap} daily {weather_type} (rounded to 2 decimal places): __, {entity_cap}: __, {dc_stat_string_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_025",
+      "original_eval_id": "025",
+      "k_level": 4,
+      "template_id": "k4_weather_location_places_dc_centroid_distance",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. How many postal codes in Maricopa County, Arizona have all their community centers located more than 2500 meters from the postal code's geographic center? Among those postal codes, which one experienced the highest average daily temperature in Kelvin on January 14, 2023? At any given time, the temperature value experienced by a region is the average of all the recorded values within that region. Report the count of qualifying postal codes, the winning postal code, its average daily temperature (rounded to 2 decimal places), the number of community centers in it, and its number of households without internet as of 2018. Count of postal codes: __, Postal code: __, Average daily temperature (rounded to 2 decimal places): __, Community centers: __, Number of households without internet: __",
+      "golden_answer": [
+        32,
+        "85326",
+        289.03,
+        3,
+        1483
+      ],
+      "golden_answer_raw": "[32, \"85326\", 289.03, 3, 1483]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "How many {region_type_plural} in {parent_region_str} have all their {entity} located more than {distance} meters from the {region_type}'s geographic center? Among those {region_type_plural}, which one experienced the highest {aggregation} daily {weather_type} in {weather_unit} on {date_string}? At any given time, the {weather_type} value experienced by a region is the average of all the recorded values within that region. Report the count of qualifying {region_type_plural}, the winning {region_type}, its {aggregation} daily {weather_type} (rounded to 2 decimal places), the number of {entity} in it, and its {dc_stat_string} as of {year}. Count of {region_type_plural}: __, {region_type_cap}: __, {aggregation_cap} daily {weather_type} (rounded to 2 decimal places): __, {entity_cap}: __, {dc_stat_string_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_026",
+      "original_eval_id": "026",
+      "k_level": 2,
+      "template_id": "k2_flood_forecast_inundation_area_pct",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. As of 2025-08-18, calculate the percentage of Central River, Gambia's area that should have been warned of upcoming floods, based on that day's predictions. Consider only high-confidence predictions issued that day within that administrative region. Round to two decimal places and reply only with the percentage value as a float (no percentage sign). Percentage (0.00%): __",
+      "golden_answer": [
+        0.97
+      ],
+      "golden_answer_raw": "[0.97]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "As of {cutoff_date}, calculate the percentage of {state_name}{country_name_string}'s area that {flood_risk_area_string}, based on that day's predictions. Consider {gauge_confidence_string} predictions issued that day within that {state_type}. Round to two decimal places and reply only with the percentage value as a float (no percentage sign). Percentage (0.00%): __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_027",
+      "original_eval_id": "027",
+      "k_level": 4,
+      "template_id": "k4_weather_location_places_dc_centroid_distance",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. How many postal codes in Morris County, New Jersey have all their EV charging stations located more than 1000 meters from the postal code's geographic center? Among those postal codes, which one experienced the highest total daily precipitation in meters on February 2, 2018? At any given time, the precipitation value experienced by a region is the average of all the recorded values within that region. Report the count of qualifying postal codes, the winning postal code, its total daily precipitation (rounded to 2 decimal places), the number of EV charging stations in it, and its number of households without cars as of 2018. Count of postal codes: __, Postal code: __, Total daily precipitation (rounded to 2 decimal places): __, Ev charging stations: __, Number of households without cars: __",
+      "golden_answer": [
+        19,
+        "07932",
+        0.01,
+        3,
+        213
+      ],
+      "golden_answer_raw": "[19, \"07932\", 0.01, 3, 213]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "How many {region_type_plural} in {parent_region_str} have all their {entity} located more than {distance} meters from the {region_type}'s geographic center? Among those {region_type_plural}, which one experienced the highest {aggregation} daily {weather_type} in {weather_unit} on {date_string}? At any given time, the {weather_type} value experienced by a region is the average of all the recorded values within that region. Report the count of qualifying {region_type_plural}, the winning {region_type}, its {aggregation} daily {weather_type} (rounded to 2 decimal places), the number of {entity} in it, and its {dc_stat_string} as of {year}. Count of {region_type_plural}: __, {region_type_cap}: __, {aggregation_cap} daily {weather_type} (rounded to 2 decimal places): __, {entity_cap}: __, {dc_stat_string_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_028",
+      "original_eval_id": "028",
+      "k_level": 4,
+      "template_id": "k4_weather_location_places_dc_centroid_distance",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. How many postal codes in Cochise County, Arizona have all their secondary schools located more than 1500 meters from the postal code's geographic center? Among those postal codes, which one experienced the highest average daily temperature in Kelvin on March 6, 2022? At any given time, the temperature value experienced by a region is the average of all the recorded values within that region. Report the count of qualifying postal codes, the winning postal code, its average daily temperature (rounded to 2 decimal places), the number of secondary schools in it, and its number of undergraduate students as of 2022. Count of postal codes: __, Postal code: __, Average daily temperature (rounded to 2 decimal places): __, Secondary schools: __, Number of undergraduate students: __",
+      "golden_answer": [
+        9,
+        "85607",
+        282.41,
+        4,
+        1029
+      ],
+      "golden_answer_raw": "[9, \"85607\", 282.41, 4, 1029]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "How many {region_type_plural} in {parent_region_str} have all their {entity} located more than {distance} meters from the {region_type}'s geographic center? Among those {region_type_plural}, which one experienced the highest {aggregation} daily {weather_type} in {weather_unit} on {date_string}? At any given time, the {weather_type} value experienced by a region is the average of all the recorded values within that region. Report the count of qualifying {region_type_plural}, the winning {region_type}, its {aggregation} daily {weather_type} (rounded to 2 decimal places), the number of {entity} in it, and its {dc_stat_string} as of {year}. Count of {region_type_plural}: __, {region_type_cap}: __, {aggregation_cap} daily {weather_type} (rounded to 2 decimal places): __, {entity_cap}: __, {dc_stat_string_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_029",
+      "original_eval_id": "029",
+      "k_level": 2,
+      "template_id": "k2_flood_forecast_inundation_area_pct",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. As of 2025-12-26, calculate the percentage of Manica, Mozambique's area that was at a high risk of above normal (but not severe) floodings, based on that day's predictions. Consider any available predictions issued that day within that province. Round to two decimal places and reply only with the percentage value as a float (no percentage sign). Percentage (0.00%): __",
+      "golden_answer": [
+        0.1
+      ],
+      "golden_answer_raw": "[0.1]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "As of {cutoff_date}, calculate the percentage of {state_name}{country_name_string}'s area that {flood_risk_area_string}, based on that day's predictions. Consider {gauge_confidence_string} predictions issued that day within that {state_type}. Round to two decimal places and reply only with the percentage value as a float (no percentage sign). Percentage (0.00%): __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_030",
+      "original_eval_id": "030",
+      "k_level": 2,
+      "template_id": "k2_climate_risk_buffer_temp_diff",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. For the center of Douglas County, Wisconsin with a 338m radius, What is the projected difference in the maximum temperature between 2026 and 2045? Change in Maximum Temp (C): __",
+      "golden_answer": [
+        1.52
+      ],
+      "golden_answer_raw": "[1.52]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "For the center of {region_name}, {state_name} with a {radius_meters}m radius, What is the projected difference in the {temp_type} temperature between {year1} and {year2}? Change in {temp_type_cap} Temp (C): __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_031",
+      "original_eval_id": "031",
+      "k_level": 4,
+      "template_id": "k4_weather_location_places_dc_centroid_distance",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. How many postal codes in Granville County, North Carolina have all their community centers located more than 1000 meters from the postal code's geographic center? Among those postal codes, which one experienced the highest average daily temperature in Kelvin on March 13, 2021? At any given time, the temperature value experienced by a region is the average of all the recorded values within that region. Report the count of qualifying postal codes, the winning postal code, its average daily temperature (rounded to 2 decimal places), the number of community centers in it, and its median household income as of 2022. Count of postal codes: __, Postal code: __, Average daily temperature (rounded to 2 decimal places): __, Community centers: __, Median household income: __",
+      "golden_answer": [
+        3,
+        "27522",
+        288.84,
+        2,
+        71477
+      ],
+      "golden_answer_raw": "[3, \"27522\", 288.84, 2, 71477]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "How many {region_type_plural} in {parent_region_str} have all their {entity} located more than {distance} meters from the {region_type}'s geographic center? Among those {region_type_plural}, which one experienced the highest {aggregation} daily {weather_type} in {weather_unit} on {date_string}? At any given time, the {weather_type} value experienced by a region is the average of all the recorded values within that region. Report the count of qualifying {region_type_plural}, the winning {region_type}, its {aggregation} daily {weather_type} (rounded to 2 decimal places), the number of {entity} in it, and its {dc_stat_string} as of {year}. Count of {region_type_plural}: __, {region_type_cap}: __, {aggregation_cap} daily {weather_type} (rounded to 2 decimal places): __, {entity_cap}: __, {dc_stat_string_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_032",
+      "original_eval_id": "032",
+      "k_level": 2,
+      "template_id": "k2_climate_risk_buffer_temp_diff",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. For the center of Raleigh, North Carolina with a 218m radius, What is the projected difference in the minimum temperature between 2045 and 2075? Change in Minimum Temp (C): __",
+      "golden_answer": [
+        2.65
+      ],
+      "golden_answer_raw": "[2.65]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "For the center of {region_name}, {state_name} with a {radius_meters}m radius, What is the projected difference in the {temp_type} temperature between {year1} and {year2}? Change in {temp_type_cap} Temp (C): __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_033",
+      "original_eval_id": "033",
+      "k_level": 2,
+      "template_id": "k2_flood_forecast_inundation_area_pct",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. As of 2025-12-26, calculate the percentage of California's area that should have been warned of upcoming floods, based on that day's predictions. Consider any available predictions issued that day within that state. Round to two decimal places and reply only with the percentage value as a float (no percentage sign). Percentage (0.00%): __",
+      "golden_answer": [
+        0.17
+      ],
+      "golden_answer_raw": "[0.17]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "As of {cutoff_date}, calculate the percentage of {state_name}{country_name_string}'s area that {flood_risk_area_string}, based on that day's predictions. Consider {gauge_confidence_string} predictions issued that day within that {state_type}. Round to two decimal places and reply only with the percentage value as a float (no percentage sign). Percentage (0.00%): __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_034",
+      "original_eval_id": "034",
+      "k_level": 2,
+      "template_id": "k2_climate_risk_buffer_temp_diff",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. For the center of Huron County, Ohio with a 1307m radius, What is the projected difference in the minimum temperature between 2029 and 2065? Change in Minimum Temp (C): __",
+      "golden_answer": [
+        4.33
+      ],
+      "golden_answer_raw": "[4.33]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "For the center of {region_name}, {state_name} with a {radius_meters}m radius, What is the projected difference in the {temp_type} temperature between {year1} and {year2}? Change in {temp_type_cap} Temp (C): __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_035",
+      "original_eval_id": "035",
+      "k_level": 2,
+      "template_id": "k2_climate_risk_buffer_temp_diff",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. For the center of Miami, Florida with a 226m radius, What is the projected difference in the minimum temperature between 2050 and 2075? Change in Minimum Temp (C): __",
+      "golden_answer": [
+        1.74
+      ],
+      "golden_answer_raw": "[1.74]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "For the center of {region_name}, {state_name} with a {radius_meters}m radius, What is the projected difference in the {temp_type} temperature between {year1} and {year2}? Change in {temp_type_cap} Temp (C): __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_036",
+      "original_eval_id": "036",
+      "k_level": 2,
+      "template_id": "k2_climate_risk_ee_admin_days_above_temp",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. For New York, New York (based on its administrative boundary), what is the projected difference in the number of days above 40 between 2030 and 2050? Change in Days Above 40C: __",
+      "golden_answer": [
+        0
+      ],
+      "golden_answer_raw": "[0]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "For {region_name}, {state_name} (based on its administrative boundary), what is the projected difference in the number of days above {threshold} between {year1} and {year2}? Change in Days Above {threshold}C: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_037",
+      "original_eval_id": "037",
+      "k_level": 3,
+      "template_id": "k3_historical_weather_location_places_isolation",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. How many postal codes in Rhode Island are more than 2380 meters away from the nearest electric vehicle charging station? Of those, which postal code experienced on average the highest daily total precipitation between January 7, 2023 (inclusive) and January 16, 2023 (exclusive) (if no postal code meets the distance criteria, respond with 'None')? At any given time, the total precipitation value experienced by a region is the average of all the recorded values within that region. Consider only EV charging stations in Rhode Island. Count of postal codes: __, Postal code with highest daily total precipitation: __",
+      "golden_answer": [
+        15,
+        "02837"
+      ],
+      "golden_answer_raw": "[15, \"02837\"]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "How many {region_type_plural} in {parent_region} are more than {distance} meters away from the nearest {entity_singular}? Of those, which {region_type} experienced on average the highest daily {weather_type_string} {time_span_string} (if no {region_type} meets the distance criteria, respond with 'None')? At any given time, the {weather_type_string} value experienced by a region is the average of all the recorded values within that region. Consider only {entity} in {parent_region}. Count of {region_type_plural}: __, {region_type_cap} with highest daily {weather_type_string}: __",
+      "snapshot_date": "2026-09-23"
+    },
+    {
+      "query_id": "geoktools_dev_038",
+      "original_eval_id": "038",
+      "k_level": 3,
+      "template_id": "k3_historical_weather_location_places_isolation",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. How many cities in Ashland County, Ohio are more than 7570 meters away from the nearest chinese restaurant? Of those, which city experienced on average the highest daily total precipitation between December 16, 2023 (inclusive) and December 20, 2023 (exclusive) (if no city meets the distance criteria, respond with 'None')? At any given time, the total precipitation value experienced by a region is the average of all the recorded values within that region. Consider only chinese restaurants in Ashland County, Ohio. Count of cities: __, City with highest daily total precipitation: __",
+      "golden_answer": [
+        26,
+        "Orangeville"
+      ],
+      "golden_answer_raw": "[26, \"Orangeville\"]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "How many {region_type_plural} in {parent_region} are more than {distance} meters away from the nearest {entity_singular}? Of those, which {region_type} experienced on average the highest daily {weather_type_string} {time_span_string} (if no {region_type} meets the distance criteria, respond with 'None')? At any given time, the {weather_type_string} value experienced by a region is the average of all the recorded values within that region. Consider only {entity} in {parent_region}. Count of {region_type_plural}: __, {region_type_cap} with highest daily {weather_type_string}: __",
+      "snapshot_date": "2026-09-23"
+    },
+    {
+      "query_id": "geoktools_dev_039",
+      "original_eval_id": "039",
+      "k_level": 2,
+      "template_id": "k2_climate_risk_ee_admin_days_above_temp",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. For Washington, District of Columbia (based on its administrative boundary), what is the projected difference in the number of days above 35 between 2030 and 2050? Change in Days Above 35C: __",
+      "golden_answer": [
+        14.959999999999997
+      ],
+      "golden_answer_raw": "[14.959999999999997]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "For {region_name}, {state_name} (based on its administrative boundary), what is the projected difference in the number of days above {threshold} between {year1} and {year2}? Change in Days Above {threshold}C: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_040",
+      "original_eval_id": "040",
+      "k_level": 2,
+      "template_id": "k2_places_location_poi_pair_ratio",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. In which postal code in Bedford County, Virginia is the ratio of parks to restaurants the fourth-highest? Postal code: __, Ratio (0.00): __",
+      "golden_answer": [
+        "24104",
+        0.57
+      ],
+      "golden_answer_raw": "[\"24104\", 0.57]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "In which {region_type} in {parent_region} is the ratio of {entity_A} to {entity_B} the {ordinal_string}{superlative}? {region_type_cap}: __, Ratio (0.00): __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_041",
+      "original_eval_id": "041",
+      "k_level": 3,
+      "template_id": "k3_historical_weather_location_places_isolation",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. How many postal codes in Cabarrus County, North Carolina are more than 3460 meters away from the nearest community center? Of those, which postal code experienced on average the highest daily total precipitation between March 1, 2020 (inclusive) and March 6, 2020 (exclusive) (if no postal code meets the distance criteria, respond with 'None')? At any given time, the total precipitation value experienced by a region is the average of all the recorded values within that region. Consider only community centers in Cabarrus County, North Carolina. Count of postal codes: __, Postal code with highest daily total precipitation: __",
+      "golden_answer": [
+        0,
+        "None"
+      ],
+      "golden_answer_raw": "[0, \"None\"]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "How many {region_type_plural} in {parent_region} are more than {distance} meters away from the nearest {entity_singular}? Of those, which {region_type} experienced on average the highest daily {weather_type_string} {time_span_string} (if no {region_type} meets the distance criteria, respond with 'None')? At any given time, the {weather_type_string} value experienced by a region is the average of all the recorded values within that region. Consider only {entity} in {parent_region}. Count of {region_type_plural}: __, {region_type_cap} with highest daily {weather_type_string}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_042",
+      "original_eval_id": "042",
+      "k_level": 2,
+      "template_id": "k2_climate_risk_ee_admin_days_above_temp",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. For Honolulu County, Hawaii (based on its administrative boundary), what is the projected difference in the number of days above 35 between 2030 and 2050? Change in Days Above 35C: __",
+      "golden_answer": [
+        0
+      ],
+      "golden_answer_raw": "[0]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "For {region_name}, {state_name} (based on its administrative boundary), what is the projected difference in the number of days above {threshold} between {year1} and {year2}? Change in Days Above {threshold}C: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_043",
+      "original_eval_id": "043",
+      "k_level": 3,
+      "template_id": "k3_historical_weather_location_places_isolation",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. How many cities in Rhode Island are more than 9390 meters away from the nearest library? Of those, which city experienced on average the highest daily average temperature between January 3, 2021 (inclusive) and January 11, 2021 (exclusive) (if no city meets the distance criteria, respond with 'None')? At any given time, the average temperature value experienced by a region is the average of all the recorded values within that region. Consider only libraries in Rhode Island. Count of cities: __, City with highest daily average temperature: __",
+      "golden_answer": [
+        0,
+        "None"
+      ],
+      "golden_answer_raw": "[0, \"None\"]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "How many {region_type_plural} in {parent_region} are more than {distance} meters away from the nearest {entity_singular}? Of those, which {region_type} experienced on average the highest daily {weather_type_string} {time_span_string} (if no {region_type} meets the distance criteria, respond with 'None')? At any given time, the {weather_type_string} value experienced by a region is the average of all the recorded values within that region. Consider only {entity} in {parent_region}. Count of {region_type_plural}: __, {region_type_cap} with highest daily {weather_type_string}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_044",
+      "original_eval_id": "044",
+      "k_level": 2,
+      "template_id": "k2_places_location_poi_pair_ratio",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. In which county in Arizona is the ratio of schools to chinese restaurants the tenth-highest? County: __, Ratio (0.00): __",
+      "golden_answer": [
+        "Pinal County",
+        11.11
+      ],
+      "golden_answer_raw": "[\"Pinal County\", 11.11]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "In which {region_type} in {parent_region} is the ratio of {entity_A} to {entity_B} the {ordinal_string}{superlative}? {region_type_cap}: __, Ratio (0.00): __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_045",
+      "original_eval_id": "045",
+      "k_level": 3,
+      "template_id": "k3_historical_weather_location_places_isolation",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. How many cities in Rhode Island are more than 1900 meters away from the nearest gym? Of those, which city experienced on average the highest daily total precipitation between December 15, 2023 (inclusive) and December 25, 2023 (exclusive) (if no city meets the distance criteria, respond with 'None')? At any given time, the total precipitation value experienced by a region is the average of all the recorded values within that region. Consider only gyms in Rhode Island. Count of cities: __, City with highest daily total precipitation: __",
+      "golden_answer": [
+        10,
+        "Greene"
+      ],
+      "golden_answer_raw": "[10, \"Greene\"]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "How many {region_type_plural} in {parent_region} are more than {distance} meters away from the nearest {entity_singular}? Of those, which {region_type} experienced on average the highest daily {weather_type_string} {time_span_string} (if no {region_type} meets the distance criteria, respond with 'None')? At any given time, the {weather_type_string} value experienced by a region is the average of all the recorded values within that region. Consider only {entity} in {parent_region}. Count of {region_type_plural}: __, {region_type_cap} with highest daily {weather_type_string}: __",
+      "snapshot_date": "2026-09-23"
+    },
+    {
+      "query_id": "geoktools_dev_046",
+      "original_eval_id": "046",
+      "k_level": 3,
+      "template_id": "k3_historical_weather_location_places_isolation",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. How many cities in Maricopa County, Arizona are more than 5760 meters away from the nearest secondary school? Of those, which city experienced on average the highest daily average temperature between March 15, 2020 (inclusive) and March 18, 2020 (exclusive) (if no city meets the distance criteria, respond with 'None')? At any given time, the average temperature value experienced by a region is the average of all the recorded values within that region. Consider only secondary schools in Maricopa County, Arizona. Count of cities: __, City with highest daily average temperature: __",
+      "golden_answer": [
+        16,
+        "Arlington"
+      ],
+      "golden_answer_raw": "[16, \"Arlington\"]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "How many {region_type_plural} in {parent_region} are more than {distance} meters away from the nearest {entity_singular}? Of those, which {region_type} experienced on average the highest daily {weather_type_string} {time_span_string} (if no {region_type} meets the distance criteria, respond with 'None')? At any given time, the {weather_type_string} value experienced by a region is the average of all the recorded values within that region. Consider only {entity} in {parent_region}. Count of {region_type_plural}: __, {region_type_cap} with highest daily {weather_type_string}: __",
+      "snapshot_date": "2026-09-23"
+    },
+    {
+      "query_id": "geoktools_dev_047",
+      "original_eval_id": "047",
+      "k_level": 4,
+      "template_id": "k4_weather_location_places_dc_poi_extremes_distance",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. In Pike County, Kentucky, find the chinese restaurant with the highest average temperature (in Kelvin) and the chinese restaurant with the lowest average temperature (in Kelvin) on January 6, 2023. Treat each chinese restaurant as a point location for weather lookups. If multiple chinese restaurants tie for the highest (or lowest), select the one farthest from the geographic center of Pike County. Calculate the distance between them in km. Also report the number of people working in manufacturing for Pike County as of 2021 and the total population as of 2021. Chinese restaurant with highest average temperature: __, Highest average temperature (in Kelvin, rounded to 4 decimal places): __, Chinese restaurant with lowest average temperature: __, Lowest average temperature (in Kelvin, rounded to 4 decimal places): __, Distance (km, rounded to 2 decimal places): __, Number of people working in manufacturing: __, Total population: __",
+      "golden_answer": [
+        "Peking Chinese Restaurant",
+        278.6696,
+        "Peking Restaurant",
+        278.3624,
+        30.46,
+        1169,
+        58914
+      ],
+      "golden_answer_raw": "[\"Peking Chinese Restaurant\", 278.6696, \"Peking Restaurant\", 278.3624, 30.46, 1169, 58914]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "In {specific_region}, {parent_region}, find the {entity_singular} with the highest {weather_type_string} (in {weather_unit}) and the {entity_singular} with the lowest {weather_type_string} (in {weather_unit}) on {date_string}. Treat each {entity_singular} as a point location for weather lookups. If multiple {entity} tie for the highest (or lowest), select the one farthest from the geographic center of {specific_region}. Calculate the distance between them in km. Also report the {dc_stat_string} for {specific_region} as of {year} and the total population as of {year}. {entity_singular_cap} with highest {weather_type_string}: __, Highest {weather_type_string} (in {weather_unit}, rounded to 4 decimal places): __, {entity_singular_cap} with lowest {weather_type_string}: __, Lowest {weather_type_string} (in {weather_unit}, rounded to 4 decimal places): __, Distance (km, rounded to 2 decimal places): __, {dc_stat_string_cap}: __, Total population: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_048",
+      "original_eval_id": "048",
+      "k_level": 2,
+      "template_id": "k2_climate_risk_ee_admin_days_above_temp",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. For Huron County, Ohio (based on its administrative boundary), what is the projected difference in the number of days above 35 between 2030 and 2050? Change in Days Above 35C: __",
+      "golden_answer": [
+        8.035055350553504
+      ],
+      "golden_answer_raw": "[8.035055350553504]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "For {region_name}, {state_name} (based on its administrative boundary), what is the projected difference in the number of days above {threshold} between {year1} and {year2}? Change in Days Above {threshold}C: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_049",
+      "original_eval_id": "049",
+      "k_level": 2,
+      "template_id": "k2_places_location_poi_pair_ratio",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. In which county in Arizona is the ratio of primary schools to greek restaurants the fifth-highest? County: __, Ratio (0.00): __",
+      "golden_answer": [
+        "La Paz County",
+        8.0
+      ],
+      "golden_answer_raw": "[\"La Paz County\", 8.0]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "In which {region_type} in {parent_region} is the ratio of {entity_A} to {entity_B} the {ordinal_string}{superlative}? {region_type_cap}: __, Ratio (0.00): __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_050",
+      "original_eval_id": "050",
+      "k_level": 3,
+      "template_id": "k3_historical_weather_location_places_isolation",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. How many postal codes in Hawaii are more than 3910 meters away from the nearest community center? Of those, which postal code experienced on average the highest daily average temperature between December 3, 2021 (inclusive) and December 11, 2021 (exclusive) (if no postal code meets the distance criteria, respond with 'None')? At any given time, the average temperature value experienced by a region is the average of all the recorded values within that region. Consider only community centers in Hawaii. Count of postal codes: __, Postal code with highest daily average temperature: __",
+      "golden_answer": [
+        12,
+        "96742"
+      ],
+      "golden_answer_raw": "[12, \"96742\"]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "How many {region_type_plural} in {parent_region} are more than {distance} meters away from the nearest {entity_singular}? Of those, which {region_type} experienced on average the highest daily {weather_type_string} {time_span_string} (if no {region_type} meets the distance criteria, respond with 'None')? At any given time, the {weather_type_string} value experienced by a region is the average of all the recorded values within that region. Consider only {entity} in {parent_region}. Count of {region_type_plural}: __, {region_type_cap} with highest daily {weather_type_string}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_051",
+      "original_eval_id": "051",
+      "k_level": 4,
+      "template_id": "k4_weather_location_places_dc_poi_extremes_distance",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. In Benton County, Washington, find the primary school with the highest average temperature (in Kelvin) and the primary school with the lowest average temperature (in Kelvin) on December 4, 2021. Treat each primary school as a point location for weather lookups. If multiple primary schools tie for the highest (or lowest), select the one farthest from the geographic center of Benton County. Calculate the distance between them in km. Also report the number of people with a bachelor's degree or higher for Benton County as of 2023 and the total population as of 2023. Primary school with highest average temperature: __, Highest average temperature (in Kelvin, rounded to 4 decimal places): __, Primary school with lowest average temperature: __, Lowest average temperature (in Kelvin, rounded to 4 decimal places): __, Distance (km, rounded to 2 decimal places): __, Number of people with a bachelor's degree or higher: __, Total population: __",
+      "golden_answer": [
+        "Eastgate Elementary School",
+        277.0698,
+        "Tapteal Elementary School",
+        276.1169,
+        23.81,
+        45156,
+        210224
+      ],
+      "golden_answer_raw": "[\"Eastgate Elementary School\", 277.0698, \"Tapteal Elementary School\", 276.1169, 23.81, 45156, 210224]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "In {specific_region}, {parent_region}, find the {entity_singular} with the highest {weather_type_string} (in {weather_unit}) and the {entity_singular} with the lowest {weather_type_string} (in {weather_unit}) on {date_string}. Treat each {entity_singular} as a point location for weather lookups. If multiple {entity} tie for the highest (or lowest), select the one farthest from the geographic center of {specific_region}. Calculate the distance between them in km. Also report the {dc_stat_string} for {specific_region} as of {year} and the total population as of {year}. {entity_singular_cap} with highest {weather_type_string}: __, Highest {weather_type_string} (in {weather_unit}, rounded to 4 decimal places): __, {entity_singular_cap} with lowest {weather_type_string}: __, Lowest {weather_type_string} (in {weather_unit}, rounded to 4 decimal places): __, Distance (km, rounded to 2 decimal places): __, {dc_stat_string_cap}: __, Total population: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_052",
+      "original_eval_id": "052",
+      "k_level": 2,
+      "template_id": "k2_climate_risk_ee_admin_days_above_temp",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. For Washington, District of Columbia (based on its administrative boundary), what is the projected difference in the number of days above 40 between 2030 and 2050? Change in Days Above 40C: __",
+      "golden_answer": [
+        3.8199999999999994
+      ],
+      "golden_answer_raw": "[3.8199999999999994]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "For {region_name}, {state_name} (based on its administrative boundary), what is the projected difference in the number of days above {threshold} between {year1} and {year2}? Change in Days Above {threshold}C: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_053",
+      "original_eval_id": "053",
+      "k_level": 2,
+      "template_id": "k2_places_location_poi_pair_ratio",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. In which county in Arizona is the ratio of schools to chinese restaurants the ninth-highest? County: __, Ratio (0.00): __",
+      "golden_answer": [
+        "Navajo County",
+        12.33
+      ],
+      "golden_answer_raw": "[\"Navajo County\", 12.33]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "In which {region_type} in {parent_region} is the ratio of {entity_A} to {entity_B} the {ordinal_string}{superlative}? {region_type_cap}: __, Ratio (0.00): __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_054",
+      "original_eval_id": "054",
+      "k_level": 3,
+      "template_id": "k3_historical_weather_location_places_isolation",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. How many postal codes in Hawaii are more than 5210 meters away from the nearest school? Of those, which postal code experienced on average the highest daily total precipitation between January 6, 2022 (inclusive) and January 8, 2022 (exclusive) (if no postal code meets the distance criteria, respond with 'None')? At any given time, the total precipitation value experienced by a region is the average of all the recorded values within that region. Consider only schools in Hawaii. Count of postal codes: __, Postal code with highest daily total precipitation: __",
+      "golden_answer": [
+        2,
+        "96737"
+      ],
+      "golden_answer_raw": "[2, \"96737\"]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "How many {region_type_plural} in {parent_region} are more than {distance} meters away from the nearest {entity_singular}? Of those, which {region_type} experienced on average the highest daily {weather_type_string} {time_span_string} (if no {region_type} meets the distance criteria, respond with 'None')? At any given time, the {weather_type_string} value experienced by a region is the average of all the recorded values within that region. Consider only {entity} in {parent_region}. Count of {region_type_plural}: __, {region_type_cap} with highest daily {weather_type_string}: __",
+      "snapshot_date": "2026-09-23"
+    },
+    {
+      "query_id": "geoktools_dev_055",
+      "original_eval_id": "055",
+      "k_level": 4,
+      "template_id": "k4_weather_location_places_dc_poi_extremes_distance",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. In Honolulu County, Hawaii, find the greek restaurant with the highest total precipitation (in meters) and the greek restaurant with the lowest total precipitation (in meters) on November 12, 2022. Treat each greek restaurant as a point location for weather lookups. If multiple greek restaurants tie for the highest (or lowest), select the one farthest from the geographic center of Honolulu County. Calculate the distance between them in km. Also report the number of households without a computer for Honolulu County as of 2021 and the total population as of 2021. Greek restaurant with highest total precipitation: __, Highest total precipitation (in meters, rounded to 4 decimal places): __, Greek restaurant with lowest total precipitation: __, Lowest total precipitation (in meters, rounded to 4 decimal places): __, Distance (km, rounded to 2 decimal places): __, Number of households without a computer: __, Total population: __",
+      "golden_answer": [
+        "Leo's Taverna",
+        0.001,
+        "Super Gyros",
+        0.0009,
+        8.5,
+        19047,
+        1015167
+      ],
+      "golden_answer_raw": "[\"Leo's Taverna\", 0.001, \"Super Gyros\", 0.0009, 8.5, 19047, 1015167]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "In {specific_region}, {parent_region}, find the {entity_singular} with the highest {weather_type_string} (in {weather_unit}) and the {entity_singular} with the lowest {weather_type_string} (in {weather_unit}) on {date_string}. Treat each {entity_singular} as a point location for weather lookups. If multiple {entity} tie for the highest (or lowest), select the one farthest from the geographic center of {specific_region}. Calculate the distance between them in km. Also report the {dc_stat_string} for {specific_region} as of {year} and the total population as of {year}. {entity_singular_cap} with highest {weather_type_string}: __, Highest {weather_type_string} (in {weather_unit}, rounded to 4 decimal places): __, {entity_singular_cap} with lowest {weather_type_string}: __, Lowest {weather_type_string} (in {weather_unit}, rounded to 4 decimal places): __, Distance (km, rounded to 2 decimal places): __, {dc_stat_string_cap}: __, Total population: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_056",
+      "original_eval_id": "056",
+      "k_level": 3,
+      "template_id": "k3_historical_weather_location_places_isolation",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. How many postal codes in Rhode Island are more than 6200 meters away from the nearest community center? Of those, which postal code experienced on average the highest daily total precipitation between December 1, 2020 (inclusive) and December 8, 2020 (exclusive) (if no postal code meets the distance criteria, respond with 'None')? At any given time, the total precipitation value experienced by a region is the average of all the recorded values within that region. Consider only community centers in Rhode Island. Count of postal codes: __, Postal code with highest daily total precipitation: __",
+      "golden_answer": [
+        6,
+        "02815"
+      ],
+      "golden_answer_raw": "[6, \"02815\"]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "How many {region_type_plural} in {parent_region} are more than {distance} meters away from the nearest {entity_singular}? Of those, which {region_type} experienced on average the highest daily {weather_type_string} {time_span_string} (if no {region_type} meets the distance criteria, respond with 'None')? At any given time, the {weather_type_string} value experienced by a region is the average of all the recorded values within that region. Consider only {entity} in {parent_region}. Count of {region_type_plural}: __, {region_type_cap} with highest daily {weather_type_string}: __",
+      "snapshot_date": "2026-09-23"
+    },
+    {
+      "query_id": "geoktools_dev_057",
+      "original_eval_id": "057",
+      "k_level": 4,
+      "template_id": "k4_weather_location_places_dc_poi_extremes_distance",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. In Penobscot County, Maine, find the gym with the highest average temperature (in Kelvin) and the gym with the lowest average temperature (in Kelvin) on December 7, 2021. Treat each gym as a point location for weather lookups. If multiple gyms tie for the highest (or lowest), select the one farthest from the geographic center of Penobscot County. Calculate the distance between them in km. Also report the number of people over 65 years old for Penobscot County as of 2023 and the total population as of 2023. Gym with highest average temperature: __, Highest average temperature (in Kelvin, rounded to 4 decimal places): __, Gym with lowest average temperature: __, Lowest average temperature (in Kelvin, rounded to 4 decimal places): __, Distance (km, rounded to 2 decimal places): __, Number of people over 65 years old: __, Total population: __",
+      "golden_answer": [
+        "Idealfitnessbrewer",
+        276.5308,
+        "Millside Fitness",
+        274.836,
+        54.83,
+        30343,
+        153571
+      ],
+      "golden_answer_raw": "[\"Idealfitnessbrewer\", 276.5308, \"Millside Fitness\", 274.836, 54.83, 30343, 153571]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "In {specific_region}, {parent_region}, find the {entity_singular} with the highest {weather_type_string} (in {weather_unit}) and the {entity_singular} with the lowest {weather_type_string} (in {weather_unit}) on {date_string}. Treat each {entity_singular} as a point location for weather lookups. If multiple {entity} tie for the highest (or lowest), select the one farthest from the geographic center of {specific_region}. Calculate the distance between them in km. Also report the {dc_stat_string} for {specific_region} as of {year} and the total population as of {year}. {entity_singular_cap} with highest {weather_type_string}: __, Highest {weather_type_string} (in {weather_unit}, rounded to 4 decimal places): __, {entity_singular_cap} with lowest {weather_type_string}: __, Lowest {weather_type_string} (in {weather_unit}, rounded to 4 decimal places): __, Distance (km, rounded to 2 decimal places): __, {dc_stat_string_cap}: __, Total population: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_058",
+      "original_eval_id": "058",
+      "k_level": 2,
+      "template_id": "k2_places_location_poi_pair_ratio",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. In which state in the United States is the ratio of coffee shops to primary schools the lowest? State: __, Ratio (0.00): __",
+      "golden_answer": [
+        "Vermont",
+        0.71
+      ],
+      "golden_answer_raw": "[\"Vermont\", 0.71]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "In which {region_type} in {parent_region} is the ratio of {entity_A} to {entity_B} the {ordinal_string}{superlative}? {region_type_cap}: __, Ratio (0.00): __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_059",
+      "original_eval_id": "059",
+      "k_level": 3,
+      "template_id": "k3_historical_weather_location_places_isolation",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. How many postal codes in Cochise County, Arizona are more than 3140 meters away from the nearest electric vehicle charging station? Of those, which postal code experienced on average the highest daily total precipitation between November 16, 2023 (inclusive) and November 22, 2023 (exclusive) (if no postal code meets the distance criteria, respond with 'None')? At any given time, the total precipitation value experienced by a region is the average of all the recorded values within that region. Consider only EV charging stations in Cochise County, Arizona. Count of postal codes: __, Postal code with highest daily total precipitation: __",
+      "golden_answer": [
+        13,
+        "85616"
+      ],
+      "golden_answer_raw": "[13, \"85616\"]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "How many {region_type_plural} in {parent_region} are more than {distance} meters away from the nearest {entity_singular}? Of those, which {region_type} experienced on average the highest daily {weather_type_string} {time_span_string} (if no {region_type} meets the distance criteria, respond with 'None')? At any given time, the {weather_type_string} value experienced by a region is the average of all the recorded values within that region. Consider only {entity} in {parent_region}. Count of {region_type_plural}: __, {region_type_cap} with highest daily {weather_type_string}: __",
+      "snapshot_date": "2026-09-23"
+    },
+    {
+      "query_id": "geoktools_dev_060",
+      "original_eval_id": "060",
+      "k_level": 4,
+      "template_id": "k4_weather_location_places_dc_poi_extremes_distance",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. In Maricopa County, Arizona, find the electric vehicle charging station with the highest average temperature (in Kelvin) and the electric vehicle charging station with the lowest average temperature (in Kelvin) on January 3, 2018. Treat each electric vehicle charging station as a point location for weather lookups. If multiple EV charging stations tie for the highest (or lowest), select the one farthest from the geographic center of Maricopa County. Calculate the distance between them in km. Also report the number of households without a computer for Maricopa County as of 2019 and the total population as of 2019. Electric vehicle charging station with highest average temperature: __, Highest average temperature (in Kelvin, rounded to 4 decimal places): __, Electric vehicle charging station with lowest average temperature: __, Lowest average temperature (in Kelvin, rounded to 4 decimal places): __, Distance (km, rounded to 2 decimal places): __, Number of households without a computer: __, Total population: __",
+      "golden_answer": [
+        "Tesla Supercharger",
+        290.0233,
+        "ChargePoint Charging Station",
+        286.298,
+        119.77,
+        103465,
+        4485414
+      ],
+      "golden_answer_raw": "[\"Tesla Supercharger\", 290.0233, \"ChargePoint Charging Station\", 286.298, 119.77, 103465, 4485414]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "In {specific_region}, {parent_region}, find the {entity_singular} with the highest {weather_type_string} (in {weather_unit}) and the {entity_singular} with the lowest {weather_type_string} (in {weather_unit}) on {date_string}. Treat each {entity_singular} as a point location for weather lookups. If multiple {entity} tie for the highest (or lowest), select the one farthest from the geographic center of {specific_region}. Calculate the distance between them in km. Also report the {dc_stat_string} for {specific_region} as of {year} and the total population as of {year}. {entity_singular_cap} with highest {weather_type_string}: __, Highest {weather_type_string} (in {weather_unit}, rounded to 4 decimal places): __, {entity_singular_cap} with lowest {weather_type_string}: __, Lowest {weather_type_string} (in {weather_unit}, rounded to 4 decimal places): __, Distance (km, rounded to 2 decimal places): __, {dc_stat_string_cap}: __, Total population: __",
+      "snapshot_date": "2026-09-23"
+    },
+    {
+      "query_id": "geoktools_dev_061",
+      "original_eval_id": "061",
+      "k_level": 2,
+      "template_id": "k2_places_dc_ratio_and_poi_count",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Which county in Hawaii had the third-highest ratio of number of undergraduate students to number of people with a bachelor's degree or higher as of 2022? For that county, what is the number of greek restaurants? Consider only counties where the number of people with a bachelor's degree or higher is not 0. County: __,  Greek restaurants count: __",
+      "golden_answer": [
+        "Hawaii County",
+        0
+      ],
+      "golden_answer_raw": "[\"Hawaii County\", 0]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Which {region_type} in {parent_region} had the {ordinal_string}{superlative} ratio of {dc_stat_string_1} to {dc_stat_string_2} as of {year}? For that {region_type}, what is the number of {entity}? Consider only {region_type_plural} where the {dc_stat_string_2} is not 0. {region_type_cap}: __,  {entity_cap} count: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_062",
+      "original_eval_id": "062",
+      "k_level": 2,
+      "template_id": "k2_places_location_poi_density_comparison",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Between zip code 78660 and zip code 77494, which one has a higher density of greek restaurants? If they have the same density, respond with 'Tie'. Density should be calculated as the number of greek restaurants divided by the land area of the postal code. Postal code: __",
+      "golden_answer": [
+        "Tie"
+      ],
+      "golden_answer_raw": "[\"Tie\"]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Between {specific_region_string_1}{parent_region_string_1} and {specific_region_string_2}{parent_region_string_2}, which one has a higher density of {entity}? If they have the same density, respond with 'Tie'. Density should be calculated as the number of {entity} divided by the land area of the {region_type}. {region_type_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_063",
+      "original_eval_id": "063",
+      "k_level": 2,
+      "template_id": "k2_climate_risk_city_buffer_water_stress_diff",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. For the center of Washington, District of Columbia with a 1405m radius, What is the projected difference in the water stress score between 2030 and 2050 under the SSP370 scenario? Change in Score: __",
+      "golden_answer": [
+        0.18
+      ],
+      "golden_answer_raw": "[0.18]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "For the center of {city_name}, {state_name} with a {radius_meters}m radius, What is the projected difference in the water stress score between {year1} and {year2} under the {scenario} scenario? Change in Score: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_064",
+      "original_eval_id": "064",
+      "k_level": 2,
+      "template_id": "k2_places_dc_ratio_and_poi_count",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Which state in the United States had the ninth-lowest ratio of number of people without health insurance to number of households without cars as of 2018? For that state, what is the number of schools? Consider only states where the number of households without cars is not 0. State: __,  Schools count: __",
+      "golden_answer": [
+        "New Mexico",
+        1535
+      ],
+      "golden_answer_raw": "[\"New Mexico\", 1535]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Which {region_type} in {parent_region} had the {ordinal_string}{superlative} ratio of {dc_stat_string_1} to {dc_stat_string_2} as of {year}? For that {region_type}, what is the number of {entity}? Consider only {region_type_plural} where the {dc_stat_string_2} is not 0. {region_type_cap}: __,  {entity_cap} count: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_065",
+      "original_eval_id": "065",
+      "k_level": 2,
+      "template_id": "k2_places_location_poi_density_comparison",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Between zip code 78660 and zip code 79936, which one has a higher density of italian restaurants? If they have the same density, respond with 'Tie'. Density should be calculated as the number of italian restaurants divided by the land area of the postal code. Postal code: __",
+      "golden_answer": [
+        "78660"
+      ],
+      "golden_answer_raw": "[\"78660\"]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Between {specific_region_string_1}{parent_region_string_1} and {specific_region_string_2}{parent_region_string_2}, which one has a higher density of {entity}? If they have the same density, respond with 'Tie'. Density should be calculated as the number of {entity} divided by the land area of the {region_type}. {region_type_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_066",
+      "original_eval_id": "066",
+      "k_level": 2,
+      "template_id": "k2_places_dc_ratio_and_poi_count",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Which county in Arizona had the ninth-highest ratio of median age to number of people over 65 years old as of 2021? For that county, what is the number of primary schools? Consider only counties where the number of people over 65 years old is not 0. County: __,  Primary schools count: __",
+      "golden_answer": [
+        "Navajo County",
+        27
+      ],
+      "golden_answer_raw": "[\"Navajo County\", 27]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Which {region_type} in {parent_region} had the {ordinal_string}{superlative} ratio of {dc_stat_string_1} to {dc_stat_string_2} as of {year}? For that {region_type}, what is the number of {entity}? Consider only {region_type_plural} where the {dc_stat_string_2} is not 0. {region_type_cap}: __,  {entity_cap} count: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_067",
+      "original_eval_id": "067",
+      "k_level": 2,
+      "template_id": "k2_places_dc_ratio_and_poi_count",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Which state in the United States had the fifth-lowest ratio of number of households without internet to number of people with a bachelor's degree or higher as of 2021? For that state, what is the number of primary schools? Consider only states where the number of people with a bachelor's degree or higher is not 0. State: __,  Primary schools count: __",
+      "golden_answer": [
+        "Maryland",
+        1025
+      ],
+      "golden_answer_raw": "[\"Maryland\", 1025]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Which {region_type} in {parent_region} had the {ordinal_string}{superlative} ratio of {dc_stat_string_1} to {dc_stat_string_2} as of {year}? For that {region_type}, what is the number of {entity}? Consider only {region_type_plural} where the {dc_stat_string_2} is not 0. {region_type_cap}: __,  {entity_cap} count: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_068",
+      "original_eval_id": "068",
+      "k_level": 2,
+      "template_id": "k2_places_location_poi_density_comparison",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Between zip code 37013 and zip code 78660, which one has a higher density of community centers? If they have the same density, respond with 'Tie'. Density should be calculated as the number of community centers divided by the land area of the postal code. Postal code: __",
+      "golden_answer": [
+        "78660"
+      ],
+      "golden_answer_raw": "[\"78660\"]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Between {specific_region_string_1}{parent_region_string_1} and {specific_region_string_2}{parent_region_string_2}, which one has a higher density of {entity}? If they have the same density, respond with 'Tie'. Density should be calculated as the number of {entity} divided by the land area of the {region_type}. {region_type_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_069",
+      "original_eval_id": "069",
+      "k_level": 2,
+      "template_id": "k2_climate_risk_city_buffer_water_stress_diff",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. For the center of Chicago, Illinois with a 460m radius, What is the projected difference in the water stress score between 2050 and 2080 under the SSP370 scenario? Change in Score: __",
+      "golden_answer": [
+        -0.28
+      ],
+      "golden_answer_raw": "[-0.28]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "For the center of {city_name}, {state_name} with a {radius_meters}m radius, What is the projected difference in the water stress score between {year1} and {year2} under the {scenario} scenario? Change in Score: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_070",
+      "original_eval_id": "070",
+      "k_level": 2,
+      "template_id": "k2_places_location_poi_density_comparison",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Between Douglas County, Wisconsin and Honolulu County, Hawaii, which one has a higher density of parks? If they have the same density, respond with 'Tie'. Density should be calculated as the number of parks divided by the land area of the county. County: __",
+      "golden_answer": [
+        "Honolulu County, Hawaii"
+      ],
+      "golden_answer_raw": "[\"Honolulu County, Hawaii\"]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Between {specific_region_string_1}{parent_region_string_1} and {specific_region_string_2}{parent_region_string_2}, which one has a higher density of {entity}? If they have the same density, respond with 'Tie'. Density should be calculated as the number of {entity} divided by the land area of the {region_type}. {region_type_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_071",
+      "original_eval_id": "071",
+      "k_level": 2,
+      "template_id": "k2_places_location_poi_density_comparison",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Between Jackson County, Alabama and Hancock County, Mississippi, which one has a higher density of movie theaters? If they have the same density, respond with 'Tie'. Density should be calculated as the number of movie theaters divided by the land area of the county. County: __",
+      "golden_answer": [
+        "Jackson County, Alabama"
+      ],
+      "golden_answer_raw": "[\"Jackson County, Alabama\"]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Between {specific_region_string_1}{parent_region_string_1} and {specific_region_string_2}{parent_region_string_2}, which one has a higher density of {entity}? If they have the same density, respond with 'Tie'. Density should be calculated as the number of {entity} divided by the land area of the {region_type}. {region_type_cap}: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_072",
+      "original_eval_id": "072",
+      "k_level": 2,
+      "template_id": "k2_climate_risk_city_buffer_water_stress_diff",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. For the center of Omaha, Nebraska with a 1672m radius, What is the projected difference in the water stress score between 2050 and 2080 under the SSP585 scenario? Change in Score: __",
+      "golden_answer": [
+        0.63
+      ],
+      "golden_answer_raw": "[0.63]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "For the center of {city_name}, {state_name} with a {radius_meters}m radius, What is the projected difference in the water stress score between {year1} and {year2} under the {scenario} scenario? Change in Score: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_073",
+      "original_eval_id": "073",
+      "k_level": 2,
+      "template_id": "k2_places_dc_ratio_and_poi_count",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Which county in Wyoming had the third-highest ratio of number of people working in manufacturing to number of households without cars as of 2022? For that county, what is the number of gas stations? Consider only counties where the number of households without cars is not 0. County: __,  Gas stations count: __",
+      "golden_answer": [
+        "Johnson County",
+        10
+      ],
+      "golden_answer_raw": "[\"Johnson County\", 10]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Which {region_type} in {parent_region} had the {ordinal_string}{superlative} ratio of {dc_stat_string_1} to {dc_stat_string_2} as of {year}? For that {region_type}, what is the number of {entity}? Consider only {region_type_plural} where the {dc_stat_string_2} is not 0. {region_type_cap}: __,  {entity_cap} count: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_074",
+      "original_eval_id": "074",
+      "k_level": 2,
+      "template_id": "k2_places_dc_superlative_state_variant",
+      "is_extra_k2_state_variant": true,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Among the 4 postal codes in Maricopa County, Arizona with the lowest number of households without a computer as of 2022, which one has the most EV charging stations? Postal code: __,  Ev charging stations count: __",
+      "golden_answer": [
+        "85045",
+        0
+      ],
+      "golden_answer_raw": "[\"85045\", 0]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Among the {region_count} {region_type_plural} with the {superlative} {dc_stat_string} as of {year}, which one has the most {entity}? {region_type_cap}: __,  {entity_cap} count: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_075",
+      "original_eval_id": "075",
+      "k_level": 2,
+      "template_id": "k2_places_dc_superlative_substate",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Among the 3 counties in Alabama with the lowest number of undergraduate students as of 2020, which one has the most movie theaters? County: __,  Movie theaters count: __",
+      "golden_answer": [
+        "Conecuh County",
+        0
+      ],
+      "golden_answer_raw": "[\"Conecuh County\", 0]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Among the {region_count} {region_type_plural} in {parent_region} with the {superlative} {dc_stat_string} as of {year}, which one has the most {entity}? {region_type_cap}: __,  {entity_cap} count: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_076",
+      "original_eval_id": "076",
+      "k_level": 2,
+      "template_id": "k2_places_dc_superlative_substate",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Among the 2 states in the United States with the highest number of people working in manufacturing as of 2021, which one has the most libraries? State: __,  Libraries count: __",
+      "golden_answer": [
+        "California",
+        2887
+      ],
+      "golden_answer_raw": "[\"California\", 2887]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Among the {region_count} {region_type_plural} in {parent_region} with the {superlative} {dc_stat_string} as of {year}, which one has the most {entity}? {region_type_cap}: __,  {entity_cap} count: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_077",
+      "original_eval_id": "077",
+      "k_level": 2,
+      "template_id": "k2_places_dc_superlative_substate",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Among the 5 states in the United States with the highest number of households without a computer as of 2020, which one has the most libraries? State: __,  Libraries count: __",
+      "golden_answer": [
+        "California",
+        2887
+      ],
+      "golden_answer_raw": "[\"California\", 2887]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Among the {region_count} {region_type_plural} in {parent_region} with the {superlative} {dc_stat_string} as of {year}, which one has the most {entity}? {region_type_cap}: __,  {entity_cap} count: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_078",
+      "original_eval_id": "078",
+      "k_level": 2,
+      "template_id": "k2_places_dc_stat_to_poi_ratio",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Which state in the United States has the highest ratio of number of people with a bachelor's degree or higher to number of greek restaurants, as of 2021? Round to two decimal places. Consider only states that have at least one greek restaurant. State: __,  Ratio: __",
+      "golden_answer": [
+        "Puerto Rico",
+        219370.0
+      ],
+      "golden_answer_raw": "[\"Puerto Rico\", 219370.0]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Which {region_type} in {parent_region} has the highest ratio of {dc_stat_string} to number of {entity}, as of {year}? Round to two decimal places. Consider only {region_type_plural} that have at least one {entity_singular}. {region_type_cap}: __,  Ratio: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_079",
+      "original_eval_id": "079",
+      "k_level": 2,
+      "template_id": "k2_places_dc_stat_to_poi_ratio",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Which state in the United States has the highest ratio of number of people without health insurance to number of coffee shops, as of 2019? Round to two decimal places. Consider only states that have at least one coffee shop. State: __,  Ratio: __",
+      "golden_answer": [
+        "Mississippi",
+        874.59
+      ],
+      "golden_answer_raw": "[\"Mississippi\", 874.59]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Which {region_type} in {parent_region} has the highest ratio of {dc_stat_string} to number of {entity}, as of {year}? Round to two decimal places. Consider only {region_type_plural} that have at least one {entity_singular}. {region_type_cap}: __,  Ratio: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_080",
+      "original_eval_id": "080",
+      "k_level": 2,
+      "template_id": "k2_places_dc_stat_to_poi_ratio",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Which postal code in Maricopa County, Arizona has the highest ratio of number of people over 65 years old to number of schools, as of 2021? Round to two decimal places. Consider only postal codes that have at least one school. Postal code: __,  Ratio: __",
+      "golden_answer": [
+        "85375",
+        22595.0
+      ],
+      "golden_answer_raw": "[\"85375\", 22595.0]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Which {region_type} in {parent_region} has the highest ratio of {dc_stat_string} to number of {entity}, as of {year}? Round to two decimal places. Consider only {region_type_plural} that have at least one {entity_singular}. {region_type_cap}: __,  Ratio: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_081",
+      "original_eval_id": "081",
+      "k_level": 2,
+      "template_id": "k2_places_dc_stat_to_poi_ratio",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. Which state in the United States has the highest ratio of number of people enrolled in schools to number of greek restaurants, as of 2021? Round to two decimal places. Consider only states that have at least one greek restaurant. State: __,  Ratio: __",
+      "golden_answer": [
+        "South Dakota",
+        217474.0
+      ],
+      "golden_answer_raw": "[\"South Dakota\", 217474.0]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "Which {region_type} in {parent_region} has the highest ratio of {dc_stat_string} to number of {entity}, as of {year}? Round to two decimal places. Consider only {region_type_plural} that have at least one {entity_singular}. {region_type_cap}: __,  Ratio: __",
+      "snapshot_date": "2026-09-15"
+    },
+    {
+      "query_id": "geoktools_dev_082",
+      "original_eval_id": "082",
+      "k_level": 2,
+      "template_id": "k2_places_location_annulus_ring_pois",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. How many libraries in Rhode Island are located in the ring between the circle with R=5km and the circle with R=6.5km around the geographic center of Rhode Island? Of those, which one is the farthest away from the ring's center? Count of libraries: __, Farthest away library: __, Distance of farthest away library [meters] (0.00): __",
+      "golden_answer": [
+        2,
+        "North Kingstown Free Library",
+        6318.99
+      ],
+      "golden_answer_raw": "[2, \"North Kingstown Free Library\", 6318.99]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "How many {entity} in {parent_region} are located in the ring between the circle with R={buffer_size}km and the circle with R={outer_radius}km around the geographic center of {parent_region}? Of those, which one is the farthest away from the ring's center? Count of {entity}: __, Farthest away {entity_singular}: __, Distance of farthest away {entity_singular} [meters] (0.00): __",
+      "snapshot_date": "2026-09-23"
+    },
+    {
+      "query_id": "geoktools_dev_083",
+      "original_eval_id": "083",
+      "k_level": 2,
+      "template_id": "k2_places_location_annulus_ring_pois",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. How many gas stations in District of Columbia are located in the ring between the circle with R=8km and the circle with R=8.77km around the geographic center of District of Columbia? Of those, which one is the farthest away from the ring's center? Count of gas stations: __, Farthest away gas station: __, Distance of farthest away gas station [meters] (0.00): __",
+      "golden_answer": [
+        4,
+        "bp",
+        8637.6
+      ],
+      "golden_answer_raw": "[4, \"bp\", 8637.6]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "How many {entity} in {parent_region} are located in the ring between the circle with R={buffer_size}km and the circle with R={outer_radius}km around the geographic center of {parent_region}? Of those, which one is the farthest away from the ring's center? Count of {entity}: __, Farthest away {entity_singular}: __, Distance of farthest away {entity_singular} [meters] (0.00): __",
+      "snapshot_date": "2026-09-23"
+    },
+    {
+      "query_id": "geoktools_dev_084",
+      "original_eval_id": "084",
+      "k_level": 2,
+      "template_id": "k2_places_location_annulus_ring_pois",
+      "is_extra_k2_state_variant": false,
+      "query": "Respond with just a JSON list of values for filling in the blanks, with quotes around strings and no quotes around numeric values. If there is more than one possible answer, use the following tie-breaking rules: for strings, provide the lexicographically smallest value; for numbers, provide the smallest numeric value. How many gas stations in Granville County, North Carolina are located in the ring between the circle with R=7km and the circle with R=7.7km around the geographic center of Granville County, North Carolina? Of those, which one is the farthest away from the ring's center? Count of gas stations: __, Farthest away gas station: __, Distance of farthest away gas station [meters] (0.00): __",
+      "golden_answer": [
+        2,
+        "Berea Mini Mart",
+        7570.81
+      ],
+      "golden_answer_raw": "[2, \"Berea Mini Mart\", 7570.81]",
+      "answer_format": "JSON list filling blanks marked with __",
+      "question_template": "How many {entity} in {parent_region} are located in the ring between the circle with R={buffer_size}km and the circle with R={outer_radius}km around the geographic center of {parent_region}? Of those, which one is the farthest away from the ring's center? Count of {entity}: __, Farthest away {entity_singular}: __, Distance of farthest away {entity_singular} [meters] (0.00): __",
+      "snapshot_date": "2026-09-23"
+    }
+  ]
+}
