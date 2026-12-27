@@ -75,6 +75,10 @@ _PLACEHOLDER = re.compile(
 _TOOLS_SECTION = re.compile(r'\n*Available Tools:[ \t]*\n*\{\{\s*tool_manifest\s*\}\}')
 _NORMALIZED = {0: 0.0, 1: 0.5, 2: 1.0}
 _DEFAULT_NUM_RUNS = {'tool_agnostic': 3, 'workflow': 1}
+# Only unwrap a single JSON block that fills the entire reply.
+_JSON_FENCE = re.compile(
+    r'```[ \t]*(?:json[ \t]*)?(?:\r\n?|\n)(.*?)(?:\r\n?|\n)[ \t]*```',
+    re.IGNORECASE | re.DOTALL)
 # Same fallbacks as the report's harness: a trailing score, or a leading one
 # ("Score: 2", or a bare number on the first line).
 _END_SCORE = re.compile(r'(?<![\w./])([012])(?:\.0)?[\s."\'}\])`]*$')
@@ -108,12 +112,13 @@ def render_prompt(template: str, case: dict, trace: str, date_header: bool = Tru
 def parse_score(reply: str) -> int | None:
   """Returns the integer rating (0, 1 or 2) from the judge reply, or None.
 
-  Same rules, in the same order, as the report's harness: a JSON object with a
-  score, else a trailing score, else a leading one.
+  Use a JSON object's score (plain or fenced), else a trailing score, else a
+  leading one.
   """
   text = reply.strip()
+  fence = _JSON_FENCE.fullmatch(text)
   try:
-    data = json.loads(text)
+    data = json.loads(fence.group(1) if fence else text)
   except ValueError:
     data = None
   if isinstance(data, dict):
@@ -121,7 +126,7 @@ def parse_score(reply: str) -> int | None:
       if key in data:
         try:
           val = float(data[key])
-        except (TypeError, ValueError):
+        except (TypeError, ValueError, OverflowError):
           break
         if val in (0, 1, 2):
           return int(val)

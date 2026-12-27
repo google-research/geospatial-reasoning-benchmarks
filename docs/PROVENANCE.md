@@ -38,4 +38,7 @@ The `210` `GeoKTools` and `76` `GeoExpertQueries` test queries are kept private 
 
 ## 5. Versioning
 
-This is **v1.0.0** of the benchmark suite. Any future change to a golden answer or template will be released as a new version with a changelog entry in this file.
+- **GeoExpertQueries v2.0.0** — The autorater now reads the explicit rating in a complete fenced JSON reply before applying the text fallbacks. This can change scores when a judge wraps JSON in Markdown. The prompts, development cases and GeoKTools v1.0.0 are unchanged.
+- **v1.0.0** — Initial release of both benchmarks, corresponding to the Technical Report.
+
+Any future change to a golden answer or template will be released as a new version with a changelog entry in this file.

@@ -1,6 +1,6 @@
 {
   "benchmark": "GeoExpertQueries",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "split": "dev",
   "total_queries": 25,
   "domain_cluster_distribution": {
