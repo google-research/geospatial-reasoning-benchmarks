@@ -62,6 +62,22 @@ class _StubJudge:
 
 class ParseScoreTest(unittest.TestCase):
 
+  def test_fenced_json_prefers_the_explicit_rating(self):
+    cases = (
+        ('```json\n{"score": 0, "reasoning": "Missing checks: 2."}\n```', 0),
+        ('```json\n{"score": 2, "reasoning": "Missing checks: 0."}\n```', 2),
+        ('```\n{"rating": "1", "reasoning": "Partial."}\n```', 1),
+        ('```JSON\r\n{"Rating": 2, "notes": "See site 1."}\r\n```', 2),
+        ('``` json\n{"Score": 1, "notes": "Missing checks: 2."}\n```', 1),
+        ('```\tJSON \r{"score": 0, "notes": "See site 1."}\r```', 0),
+        ('```json\n{"score": ' + '9' * 310 + '}\n```', None),
+        # A quoted example before a final verdict is still a prose reply.
+        ('```json\n{"score": 0}\n```\nFinal score: 2', 2),
+    )
+    for reply, expected in cases:
+      with self.subTest(reply=reply):
+        self.assertEqual(run_autorater.parse_score(reply), expected)
+
   def test_parse_score(self):
     cases = (
         ('2', 2),
